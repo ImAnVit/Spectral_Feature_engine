@@ -1,0 +1,6 @@
+feature_count,accuracy_mean,accuracy_std,balanced_accuracy_mean,balanced_accuracy_std,precision_macro_mean,precision_macro_std,recall_macro_mean,recall_macro_std,f1_macro_mean,f1_macro_std
+10,0.975,0.0203,0.9593,0.024,0.9686,0.0238,0.9593,0.024,0.961,0.025
+20,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0
+30,0.9994,0.0012,0.9995,0.0011,0.9995,0.0011,0.9995,0.0011,0.9995,0.0011
+50,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0
+84,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0

@@ -1,0 +1,20 @@
+feature,unique_value,nunique
+min_reflectance,0.0,1
+feature_quality_flag,GOOD,1
+higuchi_fractal_dimension,1.0,1
+katz_fractal_dimension,1.0,1
+wavelet_energy_level_1,0.0,1
+wavelet_energy_level_2,0.0,1
+wavelet_energy_level_3,0.0,1
+wavelet_entropy,0.0,1
+complexity_quality_flag,GOOD,1
+measurement_type,reflectance,1
+measurement_type_code,1,1
+grain_size,all NaN,0
+quality_score,100.0,1
+coverage,1.0,1
+interpolated_points,2101,1
+reference_source,Wikipedia,1
+collection_date,unknown,1
+collection_year,all NaN,0
+chemistry_quality_flag,GOOD,1

@@ -1,0 +1,20 @@
+{
+  "python_version": "3.12.10",
+  "scikit_learn_version": "1.9.0",
+  "numpy_version": "2.4.6",
+  "pandas_version": "3.0.3",
+  "date": "2026-08-08T18:01:45.666396",
+  "input_dataset": "features/processed_feature_table.csv",
+  "target": "mineral_name",
+  "task": "classification",
+  "selection_method": "filter + model-based + hybrid",
+  "correlation_threshold": 0.95,
+  "missing_threshold": 0.2,
+  "cv_folds": 5,
+  "random_seed": 42,
+  "dataset_rows": 1803,
+  "dataset_columns": 208,
+  "initial_features": 188,
+  "candidate_features": 84,
+  "excluded_features": []
+}

@@ -1,0 +1,209 @@
+feature_name,feature_group,description,source_module,data_type,units,expected_range
+spectrum_id,identifiers,Unique spectrum identifier for each measured spectrum.,processed_feature_table.csv,string,,unknown
+mineral_name,identifiers,Assigned mineral name for the spectrum.,processed_feature_table.csv,string,,unknown
+source_library,identifiers,Source library or repository that produced the spectrum.,processed_feature_table.csv,string,,unknown
+formula,metadata,Mineral chemical formula from metadata.,metadata_database.csv,string,,unknown
+crystal_system,metadata,Crystal system assigned to the mineral.,metadata_database.csv,string,,unknown
+space_group,metadata,International space group symbol for the mineral.,metadata_database.csv,string,,unknown
+space_group_number,metadata,International space group number for the mineral.,metadata_database.csv,float,count,0-inf
+mean_reflectance,statistics,Statistical descriptor from the standardized spectrum: mean_reflectance.,spectral_statistics_features.py,float,reflectance,0-1
+median_reflectance,statistics,Statistical descriptor from the standardized spectrum: median_reflectance.,spectral_statistics_features.py,float,reflectance,0-1
+min_reflectance,statistics,Statistical descriptor from the standardized spectrum: min_reflectance.,spectral_statistics_features.py,float,reflectance,0-1
+max_reflectance,statistics,Statistical descriptor from the standardized spectrum: max_reflectance.,spectral_statistics_features.py,float,reflectance,0-1
+spectral_range,statistics,Statistical descriptor from the standardized spectrum: spectral_range.,spectral_statistics_features.py,float,,unknown
+spectral_variance,statistics,Statistical descriptor from the standardized spectrum: spectral_variance.,spectral_statistics_features.py,float,,unknown
+spectral_std,statistics,Statistical descriptor from the standardized spectrum: spectral_std.,spectral_statistics_features.py,float,,unknown
+spectral_cv,statistics,Statistical descriptor from the standardized spectrum: spectral_cv.,spectral_statistics_features.py,float,,unknown
+reflectance_q25,statistics,Statistical descriptor from the standardized spectrum: reflectance_q25.,spectral_statistics_features.py,float,reflectance,0-1
+reflectance_q75,statistics,Statistical descriptor from the standardized spectrum: reflectance_q75.,spectral_statistics_features.py,float,reflectance,0-1
+reflectance_iqr,statistics,Statistical descriptor from the standardized spectrum: reflectance_iqr.,spectral_statistics_features.py,float,reflectance,0-1
+spectral_skewness,statistics,Statistical descriptor from the standardized spectrum: spectral_skewness.,spectral_statistics_features.py,float,,unknown
+spectral_kurtosis,statistics,Statistical descriptor from the standardized spectrum: spectral_kurtosis.,spectral_statistics_features.py,float,,unknown
+spectral_energy,statistics,Statistical descriptor from the standardized spectrum: spectral_energy.,spectral_statistics_features.py,float,,unknown
+spectral_area,statistics,Statistical descriptor from the standardized spectrum: spectral_area.,spectral_statistics_features.py,float,,unknown
+mean_spectral_slope,statistics,Statistical descriptor from the standardized spectrum: mean_spectral_slope.,spectral_statistics_features.py,float,,unknown
+max_positive_slope,statistics,Statistical descriptor from the standardized spectrum: max_positive_slope.,spectral_statistics_features.py,float,,unknown
+max_negative_slope,statistics,Statistical descriptor from the standardized spectrum: max_negative_slope.,spectral_statistics_features.py,float,,unknown
+spectral_total_variation,statistics,Statistical descriptor from the standardized spectrum: spectral_total_variation.,spectral_statistics_features.py,float,,0-inf
+num_strong_changes,statistics,Statistical descriptor from the standardized spectrum: num_strong_changes.,spectral_statistics_features.py,float,,unknown
+feature_quality_flag,statistics,Statistical descriptor from the standardized spectrum: feature_quality_flag.,spectral_statistics_features.py,string,,unknown
+total_absorption_bands,absorption,Absorption feature computed from the spectral curve: total_absorption_bands.,absorption_features.py,float,reflectance,0-inf
+deepest_band_center,absorption,Absorption feature computed from the spectral curve: deepest_band_center.,absorption_features.py,float,nm,0-inf
+deepest_band_depth,absorption,Absorption feature computed from the spectral curve: deepest_band_depth.,absorption_features.py,float,,unknown
+largest_band_area,absorption,Absorption feature computed from the spectral curve: largest_band_area.,absorption_features.py,float,,unknown
+mean_band_depth,absorption,Absorption feature computed from the spectral curve: mean_band_depth.,absorption_features.py,float,,unknown
+mean_band_width,absorption,Absorption feature computed from the spectral curve: mean_band_width.,absorption_features.py,float,,unknown
+mean_band_area,absorption,Absorption feature computed from the spectral curve: mean_band_area.,absorption_features.py,float,,unknown
+total_absorption_area,absorption,Absorption feature computed from the spectral curve: total_absorption_area.,absorption_features.py,float,reflectance,0-inf
+band_density,absorption,Absorption feature computed from the spectral curve: band_density.,absorption_features.py,float,,unknown
+absorption_depth_std,absorption,Absorption feature computed from the spectral curve: absorption_depth_std.,absorption_features.py,float,reflectance,unknown
+absorption_width_std,absorption,Absorption feature computed from the spectral curve: absorption_width_std.,absorption_features.py,float,reflectance,unknown
+band_01_center_nm,absorption,Absorption feature computed from the spectral curve: band_01_center_nm.,absorption_features.py,float,nm,0-inf
+band_01_depth,absorption,Absorption feature computed from the spectral curve: band_01_depth.,absorption_features.py,float,,unknown
+band_01_width_nm,absorption,Absorption feature computed from the spectral curve: band_01_width_nm.,absorption_features.py,float,nm,0-inf
+band_01_area,absorption,Absorption feature computed from the spectral curve: band_01_area.,absorption_features.py,float,,unknown
+band_01_left_edge,absorption,Absorption feature computed from the spectral curve: band_01_left_edge.,absorption_features.py,float,,unknown
+band_01_right_edge,absorption,Absorption feature computed from the spectral curve: band_01_right_edge.,absorption_features.py,float,,unknown
+band_01_asymmetry,absorption,Absorption feature computed from the spectral curve: band_01_asymmetry.,absorption_features.py,float,,unknown
+band_01_prominence,absorption,Absorption feature computed from the spectral curve: band_01_prominence.,absorption_features.py,float,,unknown
+band_02_center_nm,absorption,Absorption feature computed from the spectral curve: band_02_center_nm.,absorption_features.py,float,nm,0-inf
+band_02_depth,absorption,Absorption feature computed from the spectral curve: band_02_depth.,absorption_features.py,float,,unknown
+band_02_width_nm,absorption,Absorption feature computed from the spectral curve: band_02_width_nm.,absorption_features.py,float,nm,0-inf
+band_02_area,absorption,Absorption feature computed from the spectral curve: band_02_area.,absorption_features.py,float,,unknown
+band_02_left_edge,absorption,Absorption feature computed from the spectral curve: band_02_left_edge.,absorption_features.py,float,,unknown
+band_02_right_edge,absorption,Absorption feature computed from the spectral curve: band_02_right_edge.,absorption_features.py,float,,unknown
+band_02_asymmetry,absorption,Absorption feature computed from the spectral curve: band_02_asymmetry.,absorption_features.py,float,,unknown
+band_02_prominence,absorption,Absorption feature computed from the spectral curve: band_02_prominence.,absorption_features.py,float,,unknown
+band_03_center_nm,absorption,Absorption feature computed from the spectral curve: band_03_center_nm.,absorption_features.py,float,nm,0-inf
+band_03_depth,absorption,Absorption feature computed from the spectral curve: band_03_depth.,absorption_features.py,float,,unknown
+band_03_width_nm,absorption,Absorption feature computed from the spectral curve: band_03_width_nm.,absorption_features.py,float,nm,0-inf
+band_03_area,absorption,Absorption feature computed from the spectral curve: band_03_area.,absorption_features.py,float,,unknown
+band_03_left_edge,absorption,Absorption feature computed from the spectral curve: band_03_left_edge.,absorption_features.py,float,,unknown
+band_03_right_edge,absorption,Absorption feature computed from the spectral curve: band_03_right_edge.,absorption_features.py,float,,unknown
+band_03_asymmetry,absorption,Absorption feature computed from the spectral curve: band_03_asymmetry.,absorption_features.py,float,,unknown
+band_03_prominence,absorption,Absorption feature computed from the spectral curve: band_03_prominence.,absorption_features.py,float,,unknown
+band_04_center_nm,absorption,Absorption feature computed from the spectral curve: band_04_center_nm.,absorption_features.py,float,nm,0-inf
+band_04_depth,absorption,Absorption feature computed from the spectral curve: band_04_depth.,absorption_features.py,float,,unknown
+band_04_width_nm,absorption,Absorption feature computed from the spectral curve: band_04_width_nm.,absorption_features.py,float,nm,0-inf
+band_04_area,absorption,Absorption feature computed from the spectral curve: band_04_area.,absorption_features.py,float,,unknown
+band_04_left_edge,absorption,Absorption feature computed from the spectral curve: band_04_left_edge.,absorption_features.py,float,,unknown
+band_04_right_edge,absorption,Absorption feature computed from the spectral curve: band_04_right_edge.,absorption_features.py,float,,unknown
+band_04_asymmetry,absorption,Absorption feature computed from the spectral curve: band_04_asymmetry.,absorption_features.py,float,,unknown
+band_04_prominence,absorption,Absorption feature computed from the spectral curve: band_04_prominence.,absorption_features.py,float,,unknown
+band_05_center_nm,absorption,Absorption feature computed from the spectral curve: band_05_center_nm.,absorption_features.py,float,nm,0-inf
+band_05_depth,absorption,Absorption feature computed from the spectral curve: band_05_depth.,absorption_features.py,float,,unknown
+band_05_width_nm,absorption,Absorption feature computed from the spectral curve: band_05_width_nm.,absorption_features.py,float,nm,0-inf
+band_05_area,absorption,Absorption feature computed from the spectral curve: band_05_area.,absorption_features.py,float,,unknown
+band_05_left_edge,absorption,Absorption feature computed from the spectral curve: band_05_left_edge.,absorption_features.py,float,,unknown
+band_05_right_edge,absorption,Absorption feature computed from the spectral curve: band_05_right_edge.,absorption_features.py,float,,unknown
+band_05_asymmetry,absorption,Absorption feature computed from the spectral curve: band_05_asymmetry.,absorption_features.py,float,,unknown
+band_05_prominence,absorption,Absorption feature computed from the spectral curve: band_05_prominence.,absorption_features.py,float,,unknown
+band_06_center_nm,absorption,Absorption feature computed from the spectral curve: band_06_center_nm.,absorption_features.py,float,nm,0-inf
+band_06_depth,absorption,Absorption feature computed from the spectral curve: band_06_depth.,absorption_features.py,float,,unknown
+band_06_width_nm,absorption,Absorption feature computed from the spectral curve: band_06_width_nm.,absorption_features.py,float,nm,0-inf
+band_06_area,absorption,Absorption feature computed from the spectral curve: band_06_area.,absorption_features.py,float,,unknown
+band_06_left_edge,absorption,Absorption feature computed from the spectral curve: band_06_left_edge.,absorption_features.py,float,,unknown
+band_06_right_edge,absorption,Absorption feature computed from the spectral curve: band_06_right_edge.,absorption_features.py,float,,unknown
+band_06_asymmetry,absorption,Absorption feature computed from the spectral curve: band_06_asymmetry.,absorption_features.py,float,,unknown
+band_06_prominence,absorption,Absorption feature computed from the spectral curve: band_06_prominence.,absorption_features.py,float,,unknown
+band_07_center_nm,absorption,Absorption feature computed from the spectral curve: band_07_center_nm.,absorption_features.py,float,nm,0-inf
+band_07_depth,absorption,Absorption feature computed from the spectral curve: band_07_depth.,absorption_features.py,float,,unknown
+band_07_width_nm,absorption,Absorption feature computed from the spectral curve: band_07_width_nm.,absorption_features.py,float,nm,0-inf
+band_07_area,absorption,Absorption feature computed from the spectral curve: band_07_area.,absorption_features.py,float,,unknown
+band_07_left_edge,absorption,Absorption feature computed from the spectral curve: band_07_left_edge.,absorption_features.py,float,,unknown
+band_07_right_edge,absorption,Absorption feature computed from the spectral curve: band_07_right_edge.,absorption_features.py,float,,unknown
+band_07_asymmetry,absorption,Absorption feature computed from the spectral curve: band_07_asymmetry.,absorption_features.py,float,,unknown
+band_07_prominence,absorption,Absorption feature computed from the spectral curve: band_07_prominence.,absorption_features.py,float,,unknown
+band_08_center_nm,absorption,Absorption feature computed from the spectral curve: band_08_center_nm.,absorption_features.py,float,nm,0-inf
+band_08_depth,absorption,Absorption feature computed from the spectral curve: band_08_depth.,absorption_features.py,float,,unknown
+band_08_width_nm,absorption,Absorption feature computed from the spectral curve: band_08_width_nm.,absorption_features.py,float,nm,0-inf
+band_08_area,absorption,Absorption feature computed from the spectral curve: band_08_area.,absorption_features.py,float,,unknown
+band_08_left_edge,absorption,Absorption feature computed from the spectral curve: band_08_left_edge.,absorption_features.py,float,,unknown
+band_08_right_edge,absorption,Absorption feature computed from the spectral curve: band_08_right_edge.,absorption_features.py,float,,unknown
+band_08_asymmetry,absorption,Absorption feature computed from the spectral curve: band_08_asymmetry.,absorption_features.py,float,,unknown
+band_08_prominence,absorption,Absorption feature computed from the spectral curve: band_08_prominence.,absorption_features.py,float,,unknown
+band_09_center_nm,absorption,Absorption feature computed from the spectral curve: band_09_center_nm.,absorption_features.py,float,nm,0-inf
+band_09_depth,absorption,Absorption feature computed from the spectral curve: band_09_depth.,absorption_features.py,float,,unknown
+band_09_width_nm,absorption,Absorption feature computed from the spectral curve: band_09_width_nm.,absorption_features.py,float,nm,0-inf
+band_09_area,absorption,Absorption feature computed from the spectral curve: band_09_area.,absorption_features.py,float,,unknown
+band_09_left_edge,absorption,Absorption feature computed from the spectral curve: band_09_left_edge.,absorption_features.py,float,,unknown
+band_09_right_edge,absorption,Absorption feature computed from the spectral curve: band_09_right_edge.,absorption_features.py,float,,unknown
+band_09_asymmetry,absorption,Absorption feature computed from the spectral curve: band_09_asymmetry.,absorption_features.py,float,,unknown
+band_09_prominence,absorption,Absorption feature computed from the spectral curve: band_09_prominence.,absorption_features.py,float,,unknown
+band_10_center_nm,absorption,Absorption feature computed from the spectral curve: band_10_center_nm.,absorption_features.py,float,nm,0-inf
+band_10_depth,absorption,Absorption feature computed from the spectral curve: band_10_depth.,absorption_features.py,float,,unknown
+band_10_width_nm,absorption,Absorption feature computed from the spectral curve: band_10_width_nm.,absorption_features.py,float,nm,0-inf
+band_10_area,absorption,Absorption feature computed from the spectral curve: band_10_area.,absorption_features.py,float,,unknown
+band_10_left_edge,absorption,Absorption feature computed from the spectral curve: band_10_left_edge.,absorption_features.py,float,,unknown
+band_10_right_edge,absorption,Absorption feature computed from the spectral curve: band_10_right_edge.,absorption_features.py,float,,unknown
+band_10_asymmetry,absorption,Absorption feature computed from the spectral curve: band_10_asymmetry.,absorption_features.py,float,,unknown
+band_10_prominence,absorption,Absorption feature computed from the spectral curve: band_10_prominence.,absorption_features.py,float,,unknown
+absorption_quality_flag,absorption,Absorption feature computed from the spectral curve: absorption_quality_flag.,absorption_features.py,string,reflectance,unknown
+spectral_entropy,complexity,Complexity-based feature describing spectral structure: spectral_entropy.,complexity_features.py,float,nats,0-inf
+normalized_entropy,complexity,Complexity-based feature describing spectral structure: normalized_entropy.,complexity_features.py,float,nats,0-inf
+total_variation,complexity,Complexity-based feature describing spectral structure: total_variation.,complexity_features.py,float,,0-inf
+mean_variation,complexity,Complexity-based feature describing spectral structure: mean_variation.,complexity_features.py,float,,unknown
+rms_variation,complexity,Complexity-based feature describing spectral structure: rms_variation.,complexity_features.py,float,,unknown
+max_local_variation,complexity,Complexity-based feature describing spectral structure: max_local_variation.,complexity_features.py,float,,unknown
+mean_absolute_derivative,complexity,Complexity-based feature describing spectral structure: mean_absolute_derivative.,complexity_features.py,float,,unknown
+derivative_std,complexity,Complexity-based feature describing spectral structure: derivative_std.,complexity_features.py,float,,unknown
+derivative_energy,complexity,Complexity-based feature describing spectral structure: derivative_energy.,complexity_features.py,float,,unknown
+maximum_derivative,complexity,Complexity-based feature describing spectral structure: maximum_derivative.,complexity_features.py,float,,unknown
+minimum_derivative,complexity,Complexity-based feature describing spectral structure: minimum_derivative.,complexity_features.py,float,,unknown
+mean_absolute_curvature,complexity,Complexity-based feature describing spectral structure: mean_absolute_curvature.,complexity_features.py,float,,unknown
+curvature_std,complexity,Complexity-based feature describing spectral structure: curvature_std.,complexity_features.py,float,,unknown
+maximum_curvature,complexity,Complexity-based feature describing spectral structure: maximum_curvature.,complexity_features.py,float,,unknown
+curvature_energy,complexity,Complexity-based feature describing spectral structure: curvature_energy.,complexity_features.py,float,,unknown
+peak_count,complexity,Complexity-based feature describing spectral structure: peak_count.,complexity_features.py,float,count,0-inf
+valley_count,complexity,Complexity-based feature describing spectral structure: valley_count.,complexity_features.py,float,count,0-inf
+peak_density,complexity,Complexity-based feature describing spectral structure: peak_density.,complexity_features.py,float,,unknown
+mean_peak_spacing,complexity,Complexity-based feature describing spectral structure: mean_peak_spacing.,complexity_features.py,float,,unknown
+peak_spacing_std,complexity,Complexity-based feature describing spectral structure: peak_spacing_std.,complexity_features.py,float,,unknown
+higuchi_fractal_dimension,complexity,Complexity-based feature describing spectral structure: higuchi_fractal_dimension.,complexity_features.py,float,,unknown
+katz_fractal_dimension,complexity,Complexity-based feature describing spectral structure: katz_fractal_dimension.,complexity_features.py,float,,unknown
+spectral_zero_crossings,complexity,Complexity-based feature describing spectral structure: spectral_zero_crossings.,complexity_features.py,float,,unknown
+turning_points,complexity,Complexity-based feature describing spectral structure: turning_points.,complexity_features.py,float,,unknown
+oscillation_rate,complexity,Complexity-based feature describing spectral structure: oscillation_rate.,complexity_features.py,float,,unknown
+spectral_centroid,complexity,Complexity-based feature describing spectral structure: spectral_centroid.,complexity_features.py,float,,unknown
+dominant_frequency,complexity,Complexity-based feature describing spectral structure: dominant_frequency.,complexity_features.py,float,,unknown
+spectral_bandwidth,complexity,Complexity-based feature describing spectral structure: spectral_bandwidth.,complexity_features.py,float,,unknown
+spectral_flatness,complexity,Complexity-based feature describing spectral structure: spectral_flatness.,complexity_features.py,float,,unknown
+spectral_rolloff,complexity,Complexity-based feature describing spectral structure: spectral_rolloff.,complexity_features.py,float,,unknown
+wavelet_energy_level_1,complexity,Complexity-based feature describing spectral structure: wavelet_energy_level_1.,complexity_features.py,float,,unknown
+wavelet_energy_level_2,complexity,Complexity-based feature describing spectral structure: wavelet_energy_level_2.,complexity_features.py,float,,unknown
+wavelet_energy_level_3,complexity,Complexity-based feature describing spectral structure: wavelet_energy_level_3.,complexity_features.py,float,,unknown
+wavelet_entropy,complexity,Complexity-based feature describing spectral structure: wavelet_entropy.,complexity_features.py,float,nats,0-inf
+complexity_quality_flag,complexity,Complexity-based feature describing spectral structure: complexity_quality_flag.,complexity_features.py,string,,unknown
+crystal_system_code,chemistry,Chemistry-derived feature describing elemental composition or formula properties: crystal_system_code.,chemistry_features.py,int,,unknown
+crystal_symmetry_order,chemistry,Chemistry-derived feature describing elemental composition or formula properties: crystal_symmetry_order.,chemistry_features.py,int,,unknown
+measurement_type,chemistry,Chemistry-derived feature describing elemental composition or formula properties: measurement_type.,chemistry_features.py,string,,unknown
+measurement_type_code,chemistry,Chemistry-derived feature describing elemental composition or formula properties: measurement_type_code.,chemistry_features.py,int,,unknown
+instrument,chemistry,Chemistry-derived feature describing elemental composition or formula properties: instrument.,chemistry_features.py,string,,unknown
+instrument_code,chemistry,Chemistry-derived feature describing elemental composition or formula properties: instrument_code.,chemistry_features.py,int,,unknown
+grain_size,chemistry,Chemistry-derived feature describing elemental composition or formula properties: grain_size.,chemistry_features.py,float,,unknown
+source_library_code,chemistry,Chemistry-derived feature describing elemental composition or formula properties: source_library_code.,chemistry_features.py,int,,unknown
+quality_score,chemistry,Chemistry-derived feature describing elemental composition or formula properties: quality_score.,chemistry_features.py,float,,unknown
+coverage,chemistry,Chemistry-derived feature describing elemental composition or formula properties: coverage.,chemistry_features.py,float,,unknown
+pre_variance,chemistry,Chemistry-derived feature describing elemental composition or formula properties: pre_variance.,chemistry_features.py,float,,unknown
+post_variance,chemistry,Chemistry-derived feature describing elemental composition or formula properties: post_variance.,chemistry_features.py,float,,unknown
+interpolated_points,chemistry,Chemistry-derived feature describing elemental composition or formula properties: interpolated_points.,chemistry_features.py,int,,unknown
+negatives_clipped,chemistry,Chemistry-derived feature describing elemental composition or formula properties: negatives_clipped.,chemistry_features.py,int,,unknown
+outliers_adjusted,chemistry,Chemistry-derived feature describing elemental composition or formula properties: outliers_adjusted.,chemistry_features.py,int,,unknown
+reference_source,chemistry,Chemistry-derived feature describing elemental composition or formula properties: reference_source.,chemistry_features.py,string,,unknown
+collection_date,chemistry,Chemistry-derived feature describing elemental composition or formula properties: collection_date.,chemistry_features.py,string,,unknown
+collection_year,chemistry,Chemistry-derived feature describing elemental composition or formula properties: collection_year.,chemistry_features.py,float,,unknown
+number_of_unique_elements,chemistry,Chemistry-derived feature describing elemental composition or formula properties: number_of_unique_elements.,chemistry_features.py,int,count,0-inf
+total_atoms_in_formula,chemistry,Chemistry-derived feature describing elemental composition or formula properties: total_atoms_in_formula.,chemistry_features.py,float,,0-inf
+chemical_formula_length,chemistry,Chemistry-derived feature describing elemental composition or formula properties: chemical_formula_length.,chemistry_features.py,int,,unknown
+mean_atomic_fraction,chemistry,Chemistry-derived feature describing elemental composition or formula properties: mean_atomic_fraction.,chemistry_features.py,float,fraction,0-1
+max_atomic_fraction,chemistry,Chemistry-derived feature describing elemental composition or formula properties: max_atomic_fraction.,chemistry_features.py,float,fraction,0-1
+formula_entropy,chemistry,Chemistry-derived feature describing elemental composition or formula properties: formula_entropy.,chemistry_features.py,float,nats,0-inf
+element_Al,chemistry,Chemistry-derived feature describing elemental composition or formula properties: element_Al.,chemistry_features.py,float,,unknown
+element_Be,chemistry,Chemistry-derived feature describing elemental composition or formula properties: element_Be.,chemistry_features.py,float,,unknown
+element_C,chemistry,Chemistry-derived feature describing elemental composition or formula properties: element_C.,chemistry_features.py,float,,unknown
+element_Ca,chemistry,Chemistry-derived feature describing elemental composition or formula properties: element_Ca.,chemistry_features.py,float,,unknown
+element_Fe,chemistry,Chemistry-derived feature describing elemental composition or formula properties: element_Fe.,chemistry_features.py,float,,unknown
+element_H,chemistry,Chemistry-derived feature describing elemental composition or formula properties: element_H.,chemistry_features.py,float,,unknown
+element_K,chemistry,Chemistry-derived feature describing elemental composition or formula properties: element_K.,chemistry_features.py,float,,unknown
+element_Mg,chemistry,Chemistry-derived feature describing elemental composition or formula properties: element_Mg.,chemistry_features.py,float,,unknown
+element_Na,chemistry,Chemistry-derived feature describing elemental composition or formula properties: element_Na.,chemistry_features.py,float,,unknown
+element_O,chemistry,Chemistry-derived feature describing elemental composition or formula properties: element_O.,chemistry_features.py,float,,unknown
+element_P,chemistry,Chemistry-derived feature describing elemental composition or formula properties: element_P.,chemistry_features.py,float,,unknown
+element_Si,chemistry,Chemistry-derived feature describing elemental composition or formula properties: element_Si.,chemistry_features.py,float,,unknown
+element_Ti,chemistry,Chemistry-derived feature describing elemental composition or formula properties: element_Ti.,chemistry_features.py,float,,unknown
+element_Zr,chemistry,Chemistry-derived feature describing elemental composition or formula properties: element_Zr.,chemistry_features.py,float,,unknown
+atomic_fraction_Al,chemistry,Chemistry-derived feature describing elemental composition or formula properties: atomic_fraction_Al.,chemistry_features.py,float,fraction,0-1
+atomic_fraction_Be,chemistry,Chemistry-derived feature describing elemental composition or formula properties: atomic_fraction_Be.,chemistry_features.py,float,fraction,0-1
+atomic_fraction_C,chemistry,Chemistry-derived feature describing elemental composition or formula properties: atomic_fraction_C.,chemistry_features.py,float,fraction,0-1
+atomic_fraction_Ca,chemistry,Chemistry-derived feature describing elemental composition or formula properties: atomic_fraction_Ca.,chemistry_features.py,float,fraction,0-1
+atomic_fraction_Fe,chemistry,Chemistry-derived feature describing elemental composition or formula properties: atomic_fraction_Fe.,chemistry_features.py,float,fraction,0-1
+atomic_fraction_H,chemistry,Chemistry-derived feature describing elemental composition or formula properties: atomic_fraction_H.,chemistry_features.py,float,fraction,0-1
+atomic_fraction_K,chemistry,Chemistry-derived feature describing elemental composition or formula properties: atomic_fraction_K.,chemistry_features.py,float,fraction,0-1
+atomic_fraction_Mg,chemistry,Chemistry-derived feature describing elemental composition or formula properties: atomic_fraction_Mg.,chemistry_features.py,float,fraction,0-1
+atomic_fraction_Na,chemistry,Chemistry-derived feature describing elemental composition or formula properties: atomic_fraction_Na.,chemistry_features.py,float,fraction,0-1
+atomic_fraction_O,chemistry,Chemistry-derived feature describing elemental composition or formula properties: atomic_fraction_O.,chemistry_features.py,float,fraction,0-1
+atomic_fraction_P,chemistry,Chemistry-derived feature describing elemental composition or formula properties: atomic_fraction_P.,chemistry_features.py,float,fraction,0-1
+atomic_fraction_Si,chemistry,Chemistry-derived feature describing elemental composition or formula properties: atomic_fraction_Si.,chemistry_features.py,float,fraction,0-1
+atomic_fraction_Ti,chemistry,Chemistry-derived feature describing elemental composition or formula properties: atomic_fraction_Ti.,chemistry_features.py,float,fraction,0-1
+atomic_fraction_Zr,chemistry,Chemistry-derived feature describing elemental composition or formula properties: atomic_fraction_Zr.,chemistry_features.py,float,fraction,0-1
+chemistry_quality_flag,chemistry,Chemistry-derived feature describing elemental composition or formula properties: chemistry_quality_flag.,chemistry_features.py,string,,unknown

@@ -1,0 +1,15 @@
+{
+  "measurement_type": {
+    "reflectance": 1
+  },
+  "instrument": {
+    "RELAB spectrometer": 1,
+    "RRUFF spectrometer": 2,
+    "USGS spectrometer": 3
+  },
+  "source_library": {
+    "relab": 1,
+    "rruff": 2,
+    "usgs": 3
+  }
+}

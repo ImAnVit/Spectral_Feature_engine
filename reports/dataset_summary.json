@@ -1,0 +1,201 @@
+{
+  "dataset_shape": {
+    "rows": 1803,
+    "columns": 208
+  },
+  "primary_key": {
+    "column_exists": true,
+    "total_rows": 1803,
+    "unique_ids": 1803,
+    "missing_ids": 0,
+    "duplicate_ids": 0,
+    "duplicate_id_list": [],
+    "missing_id_list": [],
+    "passed": true
+  },
+  "missing_values": {
+    "features_with_missing": 90,
+    "total_missing_cells": 106765
+  },
+  "data_types": {
+    "numeric": 194,
+    "categorical": 14,
+    "boolean": 0,
+    "unexpected_object": 0
+  },
+  "infinite_values": {
+    "columns_with_invalid": 90
+  },
+  "duplicate_features": {
+    "pairs": 22
+  },
+  "constant_features": {
+    "count": 19
+  },
+  "low_variance_features": {
+    "count": 13
+  },
+  "correlated_features": {
+    "pairs": 98
+  },
+  "outliers": {
+    "features_analyzed": 192
+  },
+  "class_distribution": [
+    {
+      "class": "Albite",
+      "count": 100,
+      "percentage": 5.5463
+    },
+    {
+      "class": "Andradite",
+      "count": 100,
+      "percentage": 5.5463
+    },
+    {
+      "class": "Augite",
+      "count": 100,
+      "percentage": 5.5463
+    },
+    {
+      "class": "Dolomite",
+      "count": 100,
+      "percentage": 5.5463
+    },
+    {
+      "class": "Grossular",
+      "count": 100,
+      "percentage": 5.5463
+    },
+    {
+      "class": "Hypersthene",
+      "count": 100,
+      "percentage": 5.5463
+    },
+    {
+      "class": "Microcline",
+      "count": 100,
+      "percentage": 5.5463
+    },
+    {
+      "class": "Muscovite",
+      "count": 100,
+      "percentage": 5.5463
+    },
+    {
+      "class": "Olivine",
+      "count": 100,
+      "percentage": 5.5463
+    },
+    {
+      "class": "Quartz",
+      "count": 100,
+      "percentage": 5.5463
+    },
+    {
+      "class": "Calcite",
+      "count": 99,
+      "percentage": 5.4908
+    },
+    {
+      "class": "Enstatite",
+      "count": 98,
+      "percentage": 5.4354
+    },
+    {
+      "class": "Rutile",
+      "count": 95,
+      "percentage": 5.269
+    },
+    {
+      "class": "Spinel",
+      "count": 95,
+      "percentage": 5.269
+    },
+    {
+      "class": "Diopside",
+      "count": 93,
+      "percentage": 5.1581
+    },
+    {
+      "class": "Beryl",
+      "count": 92,
+      "percentage": 5.1026
+    },
+    {
+      "class": "Orthoclase",
+      "count": 89,
+      "percentage": 4.9362
+    },
+    {
+      "class": "Zircon",
+      "count": 68,
+      "percentage": 3.7715
+    },
+    {
+      "class": "Apatite",
+      "count": 58,
+      "percentage": 3.2169
+    },
+    {
+      "class": "Pyrope",
+      "count": 16,
+      "percentage": 0.8874
+    }
+  ],
+  "quality_score": {
+    "dataset_quality_score": 81.45,
+    "weighted_penalty": 0.185455,
+    "components": {
+      "missing_values": {
+        "weight": 0.25,
+        "penalty": 0.657947,
+        "weighted_penalty": 0.164487
+      },
+      "duplicated_rows": {
+        "weight": 0.2,
+        "penalty": 0.0,
+        "weighted_penalty": 0.0,
+        "duplicate_row_count": 0
+      },
+      "duplicated_features": {
+        "weight": 0.2,
+        "penalty": 0.001022,
+        "weighted_penalty": 0.000204,
+        "duplicate_pair_count": 22
+      },
+      "constant_features": {
+        "weight": 0.15,
+        "penalty": 0.091346,
+        "weighted_penalty": 0.013702,
+        "constant_feature_count": 19
+      },
+      "invalid_data_types": {
+        "weight": 0.1,
+        "penalty": 0.0,
+        "weighted_penalty": 0.0,
+        "unexpected_object_count": 0
+      },
+      "outlier_rate": {
+        "weight": 0.1,
+        "penalty": 0.070618,
+        "weighted_penalty": 0.007062
+      }
+    },
+    "formula": "quality_score = 100 * (1 - sum(weight_i * penalty_i)) where weights are: missing_values=0.25, duplicated_rows=0.20, duplicated_features=0.20, constant_features=0.15, invalid_data_types=0.10, outlier_rate=0.10"
+  },
+  "memory_usage": {
+    "total_memory_mb": 3.11,
+    "estimated_after_loading_mb": 3.11
+  },
+  "visual_reports": [
+    "C:\\Users\\andri\\Projects\\spectral_feature_engine\\reports\\validation\\missing_value_heatmap.png",
+    "C:\\Users\\andri\\Projects\\spectral_feature_engine\\reports\\validation\\correlation_heatmap.png",
+    "C:\\Users\\andri\\Projects\\spectral_feature_engine\\reports\\validation\\feature_variance_histogram.png",
+    "C:\\Users\\andri\\Projects\\spectral_feature_engine\\reports\\validation\\outlier_count_histogram.png",
+    "C:\\Users\\andri\\Projects\\spectral_feature_engine\\reports\\validation\\class_distribution.png",
+    "C:\\Users\\andri\\Projects\\spectral_feature_engine\\reports\\validation\\feature_type_chart.png"
+  ],
+  "generated_at": "2026-08-08T16:16:07.518904",
+  "python_version": "3.12.10"
+}

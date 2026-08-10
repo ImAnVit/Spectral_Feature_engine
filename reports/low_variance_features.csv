@@ -1,0 +1,14 @@
+feature,variance,below_threshold,threshold
+min_reflectance,0.0,True,1e-08
+max_reflectance,1.1053683605344367e-32,True,1e-08
+spectral_range,1.1053683605344367e-32,True,1e-08
+higuchi_fractal_dimension,0.0,True,1e-08
+katz_fractal_dimension,0.0,True,1e-08
+wavelet_energy_level_1,0.0,True,1e-08
+wavelet_energy_level_2,0.0,True,1e-08
+wavelet_energy_level_3,0.0,True,1e-08
+wavelet_entropy,0.0,True,1e-08
+measurement_type_code,0.0,True,1e-08
+quality_score,0.0,True,1e-08
+coverage,0.0,True,1e-08
+interpolated_points,0.0,True,1e-08

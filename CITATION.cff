@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+title: "Creating AI Models for the Automated Spectroscopic Characterization of Materials"
+abstract: >-
+  A reproducible feature-engineering and data-quality framework for mineral
+  spectroscopy machine learning. Transforms a quality-controlled, multi-library
+  mineral spectral database (RELAB, USGS, RRUFF; ~1,800 spectra, 20
+  minerals, 400-2500 nm at 1 nm resolution) into a validated,
+  machine-learning-ready feature dataset. Supports automated mineral
+  characterization, spectral complexity analysis, and future symbolic regression.
+keywords:
+  - mineral spectroscopy
+  - feature engineering
+  - machine learning
+  - reflectance spectra
+  - spectral complexity
+  - remote sensing
+  - symbolic regression
+  - data quality
+license: MIT
+type: software
+authors:
+  - name: "Spectral Feature Engine Contributors"
+date-released: "2026-08-09"
