@@ -1,4 +1,4 @@
-# Creating AI Models for the Automated Spectroscopic Characterization of Materials
+# Spectral Feature Engine
 
 A reproducible feature-engineering and data-quality framework for mineral spectroscopy machine learning. This repository transforms a quality-controlled, multi-library mineral spectral database into a validated, machine-learning-ready feature dataset — supporting automated mineral characterization, spectral complexity analysis, and future symbolic regression research.
 
